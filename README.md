@@ -17,6 +17,9 @@
 - [`Reproducibility (Bootcamp)/Week 2.html`](Reproducibility%20(Bootcamp)/Week%202.html) — Week 2 rendered notebook
 - [`Reproducibility (Bootcamp)/Week3Visualization.Rmd`](Reproducibility%20(Bootcamp)/Week3Visualization.Rmd) & [`Week3Visualization.html`](Reproducibility%20(Bootcamp)/Week3Visualization.html) — Week 3 data visualization notebook and rendered HTML
 
+### TA Project
+- [`ta-projects/data-visualization/`](ta-projects/data-visualization/) — Interactive Data Visualization project (`DataVis.Rmd`, [`DataVis.html`](https://reprorehab.github.io/2024-pod4/ta-projects/data-visualization/DataVis.html), and [`interactive_plot.html`](https://reprorehab.github.io/2024-pod4/ta-projects/data-visualization/interactive_plot.html)) by Amanda Gahlot (originally from [`amandagahlot/ReproRehab_DataVis`](https://github.com/amandagahlot/ReproRehab_DataVis))
+
 ---
 
 ## License
